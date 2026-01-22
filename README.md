@@ -10,3 +10,6 @@ Métrica Information Value
 ### Objetivo
 Aplicar conhecimentos da métrica Information Value, criando métodos.
 
+Aplicação da teoria na prática, usando o Python.
+
+Criação de uma classe centralizando a lógica do negócio em métodos.
